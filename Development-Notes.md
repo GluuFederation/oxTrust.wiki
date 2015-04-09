@@ -7,3 +7,12 @@ http://projectlombok.org/
 the good news is when you build with maven these classes are auto generated but IDEs complaints about these. For example the entity classes which has annotation @Data these classes dont have getter/setter so you would see errors on all the classes.
 
 You need to install lombok plugin to your IDE to work with oxTrust and then add lombok jar to your classpath.
+
+## Questions to be answered
+
+1. In AppInitializer.java class we have two imports
+import org.xdi.oxauth.client.uma.MetaDataConfigurationService;
+import org.xdi.oxauth.model.uma.MetadataConfiguration;
+
+I search these classes in the whole trunk of oxTrust, oxAuth and oxCore but I could not yet find the location of these classes.
+
