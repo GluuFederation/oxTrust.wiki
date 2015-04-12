@@ -35,5 +35,9 @@ When you have a configured opendj instance then go to /bat folder and double cli
 
 I will upload preconfigured opendj zip file and will provide link here.
 
+## Setting up Maven
+you can download maven zip file from 
+http://mirror.olnevhost.net/pub/apache/maven/maven-3/3.3.1/binaries/apache-maven-3.3.1-bin.tar.gz
+and configure your IDE e.g. Eclipse Luna with maven 3
 
 cont...
