@@ -33,5 +33,7 @@ So I would recommend to copy a pre-configured open DJ from any installation. I w
 
 When you have a configured opendj instance then go to /bat folder and double click on control-panel.bat. This will open swing based interface for opendj content management. It is ldap browser and you can see all the entries in your opendj instance by clicking Manage Entries. You will see glu/appliance/appliance instance id.../configuration
 
+I will upload preconfigured opendj zip file and will provide link here.
+
 
 cont...
