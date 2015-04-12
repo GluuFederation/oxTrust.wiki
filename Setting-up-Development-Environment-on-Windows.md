@@ -43,12 +43,13 @@ and configure your IDE e.g. Eclipse Luna with maven 3
 ## Setting up Tomcat
 You can use tomcat 7+ . I am using tomcat apache-tomcat-7.0.55.
 
-For configuring you tomcat correctly you need to copy Gluu configuration files to tomcat_home/conf directory. Most important files are oxTrustLdap.properties and ox-ldap.properties files. I am writing the content of these two property files here. Please note you can download gluu encryptor from
+For configuring you tomcat correctly you need to copy Gluu configuration files to tomcat_home/conf directory. Most important files are oxTrustLdap.properties and oxauth-ldap.properties files. I am writing the content of these two property files here. Please note you can download gluu encryptor from
 http://ox.gluu.org/lib/exe/fetch.php?media=oxauth:gluu-encryptor.zip
 and use 
 <pre>
 java -jar Gluu-Encryptor.jar anypassword
 </pre>
+### oxauth-ldap.properties
 <div class="highlight highlight-bash">
 <pre>
 baseDNs=o=gluu
@@ -67,4 +68,21 @@ createLdapConfigurationEntryIfNotExist=false
 certsDir=C:\\Users\\T867439\\Desktop\\gluu-server\\gluu-server\\apache-tomcat-7.0.55\\conf\\certs
 </pre>
 </div>
+
+### oxTrustLdap.properties
+<pre>
+baseDNs=o=gluu
+bindDN=cn=directory manager
+#rahat
+bindPassword=kfvfGc2MiFQ=
+#servers=localhost:1636
+servers=localhost:1389
+useSSL=false
+#useSSL: true
+maxconnections=3
+baseConfigurationDN=ou=oxtrust,ou=configuration,inum=@!4FA4.2257.A70F.C81E!0002!501D.EAD0,ou=appliances,o=gluu
+createLdapConfigurationEntryIfNotExist=false
+#createLdapConfigurationEntryIfNotExist=false
+</pre>
+
 cont...
