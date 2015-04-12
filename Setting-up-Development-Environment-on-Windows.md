@@ -87,4 +87,8 @@ createLdapConfigurationEntryIfNotExist=false
 
 You oxTrust depends on oxauth so you need to deploy oxauth war file along with your oxtrust war file. You can configure your local tomcat to run on http only but in order to do so you have to change the configurations accordingly. You can find these configuration files here
 https://github.com/GluuFederation/oxTrust/tree/master/configuration
+
+Once your tomcat is configured in your eclipse environment then you can start opendj instance and then start your tomcat server. If you don't see any LdapConnection exception on startup it means you are almost DONE with it. Now try to access your web application through browser htt://localhost:8080/identity and it will take you to oxauth login page for authentication. Provide user name as admin and password as your directory admin and if the login is successful you will see gluu home page with top menu displayed. Now you are all set.
+
+
 cont...
