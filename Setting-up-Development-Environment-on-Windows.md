@@ -47,17 +47,21 @@ For configuring you tomcat correctly you need to copy Gluu configuration files t
 http://ox.gluu.org/lib/exe/fetch.php?media=oxauth:gluu-encryptor.zip
 and use 
 <div class="highlight highlight-bash">
-`baseDNs=o=gluu`
-`bindDN=cn=directory manager`
-`#rahat`
-`bindPassword=kfvfGc2MiFQ=`
-`#servers=localhost:1636`
-`servers=localhost:1389`
-`#useSSL=true`
-`useSSL=false`
-`maxconnections=3`
-`configurationEntryDN=ou=oxauth,ou=configuration,inum=@!4FA4.2257.A70F.C81E!0002!501D.EAD0,ou=appliances,o=gluu`
-`createLdapConfigurationEntryIfNotExist=false`
-`certsDir=C:\\Users\\T867439\\Desktop\\gluu-server\\gluu-server\\apache-tomcat-7.0.55\\conf\\certs`
+<pre>
+baseDNs=o=gluu
+bindDN=cn=directory manager
+#rahat
+#bindPassword=kfvfGc2MiFQ=
+#047QJv6PycHh
+bindPassword=wKjKcvjQIHH8rzbp0NJS2g==
+#servers=localhost:1636
+servers=localhost:1389
+#useSSL=true
+useSSL=false
+maxconnections=3
+configurationEntryDN=ou=oxauth,ou=configuration,inum=@!4FA4.2257.A70F.C81E!0002!501D.EAD0,ou=appliances,o=gluu
+createLdapConfigurationEntryIfNotExist=false
+certsDir=C:\\Users\\T867439\\Desktop\\gluu-server\\gluu-server\\apache-tomcat-7.0.55\\conf\\certs
+</pre>
 </div>
 cont...
