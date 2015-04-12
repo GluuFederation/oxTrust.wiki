@@ -46,6 +46,9 @@ You can use tomcat 7+ . I am using tomcat apache-tomcat-7.0.55.
 For configuring you tomcat correctly you need to copy Gluu configuration files to tomcat_home/conf directory. Most important files are oxTrustLdap.properties and ox-ldap.properties files. I am writing the content of these two property files here. Please note you can download gluu encryptor from
 http://ox.gluu.org/lib/exe/fetch.php?media=oxauth:gluu-encryptor.zip
 and use 
+<pre>
+java -jar Gluu-Encryptor.jar anypassword
+</pre>
 <div class="highlight highlight-bash">
 <pre>
 baseDNs=o=gluu
