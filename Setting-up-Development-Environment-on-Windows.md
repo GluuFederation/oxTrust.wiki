@@ -85,4 +85,6 @@ createLdapConfigurationEntryIfNotExist=false
 #createLdapConfigurationEntryIfNotExist=false
 </pre>
 
+You oxTrust depends on oxauth so you need to deploy oxauth war file along with your oxtrust war file. You can configure your local tomcat to run on http only but in order to do so you have to change the configurations accordingly. You can find these configuration files here
+https://github.com/GluuFederation/oxTrust/tree/master/configuration
 cont...
