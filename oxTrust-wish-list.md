@@ -13,3 +13,5 @@ Please add any changes or enhancements you would like to see in oxTrust undernea
 ### Will
 1.  I would like to see the login page and registration page be more easily customizable within oxTrust. I think if we can provide a section within oxTrust to add html/css/js to style main pages, it would enable admins to more quickly and efficiently adjust the look and feel of external facing pages. 
 2. Perhaps some tool tips within the interface would be helpful so that an admin didn't have to refer to documentation for every question.
+3. Interfaces to manage Asimba
+4. Different variations of the interface based on which software is deployed.. i.e., if Shibboleth is not included in the deployment, oxTrust should not display those interfaces. 
