@@ -2,3 +2,4 @@ We're considering doing a full upgrade of the oxTrust interface (see [https://gi
 
 
 1. Feature to update Apache SSL cert. Private key, Public key and root/intermediate cert update feature required. - Zico
+2. Feature to update SAML cert. Private key & Public key update. - Zico
