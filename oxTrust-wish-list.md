@@ -1,4 +1,4 @@
-We're considering doing a comprehensive upgrade of the oxTrust interface (see [https://github.com/GluuFederation/oxTrust/issues/63](https://github.com/GluuFederation/oxTrust/issues/63). A full review of the [open oxTrust issues](https://github.com/GluuFederation/oxTrust/issues) is necessary as well.
+We're considering doing a comprehensive upgrade of the oxTrust interface (see [https://github.com/GluuFederation/oxTrust/issues/63](https://github.com/GluuFederation/oxTrust/issues/63)). A full review of the [open oxTrust issues](https://github.com/GluuFederation/oxTrust/issues) is necessary as well.
 
 Please add any changes or enhancements you would like to see in oxTrust underneath your name as a header (see below). 
 
