@@ -1,6 +1,6 @@
 We're considering doing a full upgrade of the oxTrust interface (see [https://github.com/GluuFederation/oxTrust/issues/63](https://github.com/GluuFederation/oxTrust/issues/63). A full review of the [open oxTrust issues](https://github.com/GluuFederation/oxTrust/issues) is necessary as well.
 
-Please add any changes or enhancements you would like to see here underneath your name as a header (see below). 
+Please add any changes or enhancements you would like to see in oxTrust underneath your name as a header (see below). 
 
 ### Zico
 1. Feature to update Apache SSL cert. Private key, Public key and root/intermediate cert update feature required.
