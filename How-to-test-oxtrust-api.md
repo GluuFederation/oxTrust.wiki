@@ -21,8 +21,15 @@ The oxtrust api is design to provide an easy, intuitive way to consume gluu serv
 
 ## Testing
 
-1. Launch you favorite tool to make api calls
-1. Make a get request the this endpoint **https://yourGluuHostname/identity/restv1/api/people** and you will get a list of users.
+We are going to test the Api Groups features in this demo
+
+The end points are:
+ 1. GET https://hostname/identity/restv1/api/groups : List of groups
+ 1. GET https://hostname/identity/restv1/api/groups/{groupInum}/members: List groups members
+ 1. DELETE https://hostname/identity/restv1/api/groups/{groupInum}: Delete a group
+ 1. POST https://hostname/identity/restv1/api/groups/{groupInum}/members/{userInum}: Add an existing user to group
+ 1. DELETE https://hostname/identity/restv1/api/groups/{groupInum}/members/{userInum}: Remove an existing user from group
+ 1. GET https://hostname/identity/restv1/api/groups/search?pattern={*}&size={1} : Search groups
 
 
 You can made more request on you want. The documentation for all available endpoint is not ready. Will be soon. 
