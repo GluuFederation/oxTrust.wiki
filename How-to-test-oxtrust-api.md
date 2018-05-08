@@ -30,6 +30,7 @@ The end points are:
  1. POST https://hostname/identity/restv1/api/groups/{groupInum}/members/{userInum}: Add an existing user to group
  1. DELETE https://hostname/identity/restv1/api/groups/{groupInum}/members/{userInum}: Remove an existing user from group
  1. GET https://hostname/identity/restv1/api/groups/search?pattern={*}&size={1} : Search groups
+ 1. GET https://hostname/identity/restv1/api/groups/{groupInum}: Get a group detail
 
 
 You can made more request on you want. The documentation for all available endpoint is not ready. Will be soon. 
