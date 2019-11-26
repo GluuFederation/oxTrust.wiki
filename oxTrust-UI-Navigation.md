@@ -6,11 +6,11 @@
 - SSO
    - OpenId Connect (List,Add,edit, delete Client, Scope and sector identifiers)
    - SAML (List,Add,edit, delete Trust; Configure NameId)
-- Authorization
-   - UMA (List/Add/Edit/Delete Uma Scopes and Uma resource)
 - Authentication
    - Passport (Passport providers, configuration and idp-initiated flow)
    - Raduis (Server configuration, list/edit/add/delete clients)
+- Authorization
+   - UMA (List/Add/Edit/Delete Uma Scopes and Uma resource)
 - Attributes (List/Add/Edit/Delete/Import/Export Attribute)
 - Certificates (List/Download Certificates)
 - Custom scripts (List/Add/Edit/Delete custom scripts)
