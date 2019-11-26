@@ -1,5 +1,7 @@
 ## oxTrust UI Navigation
 
+Suggested new navigation for oxTrust version 2 project:
+
 
 - Dashboard (Login/logout statistics)
 - Manage Users (Manage Users and Groups)
