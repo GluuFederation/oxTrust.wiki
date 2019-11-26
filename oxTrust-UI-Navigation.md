@@ -6,7 +6,7 @@ Suggested new navigation for oxTrust version 2 project:
 - Dashboard (Login/logout statistics)
 - Manage Users (Manage Users and Groups)
 - SSO
-   - OpenId Connect (List,Add,edit, delete Client, Scope and sector identifiers)
+   - OpenID Connect (List,Add,edit, delete Client, Scope and sector identifiers)
    - SAML (List,Add,edit, delete Trust; Configure NameId)
 - Authentication
    - Passport (Passport providers, configuration and idp-initiated flow)
