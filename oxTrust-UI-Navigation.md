@@ -23,4 +23,4 @@ Suggested new navigation for oxTrust version 2 project:
    - Cache Refresh (manage cache refresh)
    - JSON (oxtrust && oxauth json config)
    - Authentication 
-   - Security (roles/permission management, password policy (max length, etc.))
+   - Security (oxTrust roles/permission management, password policy (max length, etc.))
