@@ -13,64 +13,42 @@
 5) Note down client secret and client id.
 
 ## Enable and setup DUO script for 2 factor authentication.
-1) Login in to oxtrust admin panel.
-2) In Configuration section move to manage custom script.
-3) Enable and setup duo script by following the document (https://gluu.org/docs/ce/authn-guide/duo/)
-### Note Since we don't need duo as default authentication so don't enable under Configuration > Manage Authentication > Default Authentication Method.
+1. Login in to oxtrust admin panel.
+1. In Configuration section move to manage custom script.
+1. Enable and setup duo script by following the document (https://gluu.org/docs/ce/authn-guide/duo/)
 
-## How to setup mod auth openidc  for setup authentication.
-### We need to setup two authentication for two level of the site , suppose top level '/' only require password authentication while within site there is folder called '2fa' which required two factor authentication.
+Note Since we don't need duo as default authentication so don't enable under Configuration > Manage Authentication > Default Authentication Method.
 
-1) vi /etc/apache2/sites-available/default-ssl.conf
+## How to setup mod auth openidc for setup 
+We need to setup two authentication for two level of the site , suppose top level '/' only require password authentication while within site there is folder called '2fa' which required two factor authentication.
 
+1) `vi /etc/apache2/sites-available/default-ssl.conf`
+
+```
 OIDCProviderMetadataURL <gluu server host name>/.well-known/openid-configuration
-
 OIDCClientID client id
-
 OIDCClientSecret client secret
-
 OIDCRedirectURI <web server hostname >
-
 OIDCResponseType code
-
 OIDCScope "openid profile email"
-
 OIDCSSLValidateServer Off
-
 OIDCCryptoPassphrase test1
-
 OIDCPassClaimsAs environment
-
 OIDCClaimPrefix USERINFO_
-
 OIDCPassIDTokenAs payload
-
 <Location "/">
-
     Require valid-user
-
     AuthType openid-connect
-
 </ Location>
 
 <Location "/2fa/">
-
   AuthType openid-connect
-
- Require claim acr:duo
-
+  Require claim acr:duo
   OIDCUnAutzAction auth
-
- OIDCPathAuthRequestParams acr_values=duo
-
+  OIDCPathAuthRequestParams acr_values=duo
   Require valid-user 
-
 </ Location>
-
-
- 
-
-
+```
 
 
 
