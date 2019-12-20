@@ -4,7 +4,7 @@ Based on instructions on [mod_auth_oidc doc](https://github.com/zmartzone/mod_au
 
 ## Prerequisites
 1) Gluu Server 4.0.
-2) Web Server apache 2
+2) Apache 2 web server
 3) mod_auth_openidc plugin
 
 ## Create OpenID connect client in gluu server.
