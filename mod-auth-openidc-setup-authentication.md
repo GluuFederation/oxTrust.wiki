@@ -1,11 +1,13 @@
-## How to setup mod auth openidc setup authentication(https://github.com/zmartzone/mod_auth_openidc/wiki/Step-up-Authentication) with gluu server 4.0.
+## Stepped up authn with mod_auth_openidc
+
+Based on instructions on [mod_auth_oidc doc](https://github.com/zmartzone/mod_auth_openidc/wiki/Step-up-Authentication)
 
 ## Prerequisites
 1) Gluu Server 4.0.
-2) Web Server apache2.
-3) mod auth openidc 
+2) Web Server apache 2
+3) mod_auth_openidc plugin
 
-## How to create open id connect client in gluu server.
+## Create OpenID connect client in gluu server.
 1) Log in to oxtrust admin panel.
 2) navigate to open id connect 
 3) on client section , click on add client.
