@@ -46,22 +46,26 @@ OIDCClaimPrefix USERINFO_
 OIDCPassIDTokenAs payload
 
 <Location "/">
+
     Require valid-user
+
     AuthType openid-connect
-</Location>
+
+</ Location>
 
 <Location "/2fa/">
+
   AuthType openid-connect
 
-**  Require claim acr:duo**
+ Require claim acr:duo
 
   OIDCUnAutzAction auth
 
-**  OIDCPathAuthRequestParams acr_values=duo**
+ OIDCPathAuthRequestParams acr_values=duo
 
   Require valid-user 
 
-</Location>
+</ Location>
 
 
  
