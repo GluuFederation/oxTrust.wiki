@@ -9,7 +9,7 @@ Based on instructions on [mod_auth_oidc doc](https://github.com/zmartzone/mod_au
 
 ## Create OpenID connect client in gluu server.
 1) Log in to oxtrust admin panel.
-2) navigate to OpenID connect 
+2) Navigate to OpenID connect 
 3) In client section, click on add client.
 4) Create a client by providing appropriate login `redirect_uri, scope , grant uri and response type. 
 5) Note down client secret and client id.
