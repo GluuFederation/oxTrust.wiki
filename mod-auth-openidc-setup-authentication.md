@@ -11,7 +11,7 @@ Based on instructions on [mod_auth_oidc doc](https://github.com/zmartzone/mod_au
 1) Log in to oxtrust admin panel.
 2) Navigate to OpenID connect 
 3) In client section, click on add client.
-4) Create a client by providing appropriate login `redirect_uri, scope , grant uri and response type. 
+4) Create a client by providing appropriate login redirect_uri, scope , grant uri and response type. 
 5) Note down client secret and client id.
 
 ## Enable and setup DUO script for 2 factor authentication.
