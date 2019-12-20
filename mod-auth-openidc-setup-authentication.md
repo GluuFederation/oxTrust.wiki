@@ -9,9 +9,9 @@ Based on instructions on [mod_auth_oidc doc](https://github.com/zmartzone/mod_au
 
 ## Create OpenID connect client in gluu server.
 1) Log in to oxtrust admin panel.
-2) navigate to open id connect 
-3) on client section , click on add client.
-4) create a client by providing appropriate login redirect uri , scope , grant uri and response type. 
+2) navigate to OpenID connect 
+3) In client section, click on add client.
+4) Create a client by providing appropriate login `redirect_uri, scope , grant uri and response type. 
 5) Note down client secret and client id.
 
 ## Enable and setup DUO script for 2 factor authentication.
@@ -22,7 +22,7 @@ Based on instructions on [mod_auth_oidc doc](https://github.com/zmartzone/mod_au
 Note Since we don't need duo as default authentication so don't enable under Configuration > Manage Authentication > Default Authentication Method.
 
 ## How to setup mod auth openidc for setup 
-We need to setup two authentication for two level of the site , suppose top level '/' only require password authentication while within site there is folder called '2fa' which required two factor authentication.
+We need to setup two authentication for two level of the site, suppose top level '/' only requires password authentication while within the site, there is folder '/2fa' which requires two factor authentication.
 
 1) `vi /etc/apache2/sites-available/default-ssl.conf`
 
