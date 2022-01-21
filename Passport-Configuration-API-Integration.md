@@ -1,4 +1,4 @@
-To implement the Passport Configuration Api, we created a new ou in ldap i.e. ou=passport-config which contains entries for every passport configurations. Each entry will contains the attributes like inum, remoteidpName, remoteIdpHost, selectedSingleSignOnService, supportedSingleSignOnServices, signingCertificates.
+To implement the Passport Configuration Api, we created a new ou in ldap i.e. ou=passport-config which contains entries for every passport configurations. Each entry will contains the attributes like inum, remoteidpName, remoteIdpHost, selectedSingleSignOnService, supportedSingleSignOnServices, signingCertificate.
 
 Here is the ou=passport-config structure.
 
