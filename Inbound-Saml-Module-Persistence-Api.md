@@ -49,3 +49,9 @@ POST to `/inbound-saml/trusted-idps/metadata` using `BASIC auth` (for MVP), json
  	- name(any name), 
 	- url (metadata url). 
 
+## Any services that will need to run for this to work
+
+- oxAuth
+- oxTrust
+- InboundSaml
+- OpenDJ
