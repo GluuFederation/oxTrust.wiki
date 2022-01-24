@@ -26,14 +26,14 @@ Each entry will contain the attributes like inum, remoteidpName, remoteIdpHost, 
 
 `remoteIdpHost` should be never duplicated.
 
-![image](https://user-images.githubusercontent.com/15937500/150534083-107be412-6fb7-478b-9462-26c9afd6fdac.png)
+![image](https://user-images.githubusercontent.com/15937500/150825404-b4b8717f-ea3f-47dd-a383-06d29518c976.png)
 
 
 ## objectclass definition for the entity
 
-Here is the `trusted-idp` Entry's structure.
+Here is the sample`trusted-idp` Entry's structure.
 
-![image](https://user-images.githubusercontent.com/15937500/150534377-579af379-3da8-4d87-aaaa-77dd800a7b93.png)
+![image](https://user-images.githubusercontent.com/15937500/150825561-71716de0-b9f2-4c03-9279-308b54c60bea.png)
 
 
 ## Endpoint Names
