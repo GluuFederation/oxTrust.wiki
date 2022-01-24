@@ -38,7 +38,7 @@ Here is the sample`trusted-idp` Entry's structure.
 
 ## Endpoint Names
 Should be setup according to entity name
-`/inbound-saml/<entity_name>`, i.e.: `/inbound-saml/trusted-idp/`
+`/inbound-saml/trusted-idp/<remoteIdpHost>`, if remoteIdpHost = testHost then : `/inbound-saml/trusted-idp/testHost`
 
 
 ## How to manage the data
