@@ -5,7 +5,7 @@
 1. Where in the LDAP tree the data goes
 2. objectclass definition for the entity
 3. Endpoint names
-4. how USG will manage this data.
+4. how customers will manage this data.
 5. any services that will need to run for this to work… (no more surprises about a database or some other component that needs to run)
 
 ## Important Note
