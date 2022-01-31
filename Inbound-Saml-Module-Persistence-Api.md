@@ -1,6 +1,6 @@
 
 
-# Sumary
+# Summary
 
 1. Where in the LDAP tree the data goes
 2. objectclass definition for the entity
@@ -37,8 +37,102 @@ Here is the sample`trusted-idp` Entry's structure.
 
 
 ## Endpoint Names
+
+To use Trust-IDP APIs, you have to first enable the oxTrust-api in gluu server, as per docs [oxtrust-api](https://gluu.org/docs/gluu-server/4.3/api-guide/oxtrust-api/)
+
 Should be setup according to entity name
 `/inbound-saml/trusted-idp/<remoteIdpHost>`, if remoteIdpHost = testHost then : `/inbound-saml/trusted-idp/testHost`
+
+
+1) To fetch all remote IDPs
+
+  Get API Endpoint Url : `https://{gluu.host}/identity/restv1/api/v1/inbound-saml/trusted-idp`
+
+  Set Header parameters as per UMA or Test protection mode
+
+2) To fetch  remote IDPs by remoteIDPHost
+
+  Get API Endpoint Url : `https://{gluu.host}/identity/restv1/api/v1/inbound-saml/trusted-idp/{remoteIDPHost}`
+
+  Set Header parameters as per UMA or Test protection mode
+
+
+3) To create new remote IDP:
+
+  Post API Endpoint Url : `https://{gluu.host}/identity/restv1/api/v1/inbound-saml/trusted-idp`
+
+  Header : Authorization token or UMA token
+
+  Body : 
+`  {
+    "name": "test",
+    "host": "test",
+    "signingCertificates": "MIIDBDCCAeygAwIBAgIhAOqA6qeE/ZnT2aXMzo57OYSY2iv/Qc83nIGyAK2Cw8ofMA0GCSqGSIb3DQEBDAUAMCExHzAdBgNVBAMMFm94QXV0aCBDQSBDZXJ0aWZpY2F0ZXMwHhcNMjIwMTE1MTIyMTUxWhcNMjIwMTE3MTIyMTU5WjAhMR8wHQYDVQQDDBZveEF1dGggQ0EgQ2VydGlmaWNhdGVzMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAjjPLe5gJcQc0tooQgGlajL/3xxvaVHbF/dpqelOQLKoKhC2apA5IKXBqG6elZVDPejAAmoGgnqurTF4YO8RslHSXr1NliikMOPayuzsA1kYObDhIu8W6jsSAaGErtuZPA0EnBK3/UcWkyuh04E25Lys4Du8Aj3i1DDMJXNlidSCT8Lp99nGpJM4syqScS4cDeLavwZ75oQfBLr1zA75e1pxvlo19x+lEox7fHcXD6HOGXiKGo240d+7GwbHjRdX092bSQCy0ahcvHhRIvW/6yNZjVLNUiKlYD757yVWg2qSO0bo6MIb6XJILEcw5bfpPPHX2kMW3/C7j0y9fxF6uRQIDAQABoycwJTAjBgNVHSUEHDAaBggrBgEFBQcDAQYIKwYBBQUHAwIGBFUdJQAwDQYJKoZIhvcNAQEMBQADggEBAIWRtCXzZrhPBANzp63ebRnboB1rZRDpUcOpwYKOv2P6/cRU6sspwpKbGMgPGeoulfvemXrvMP0MX0RmXuw+ZEH6Jsh6lY/VLnYUmxhM9mkGKHkeXnMOgU09tyWBLwCy2EibVMrmZUb4NuWZP2E89E+zoFW8R4S6i0xoB4SgUM+8s/0c7RTLXH4Eqwah0bwI1DKr/9ucWTTGTxM2CQL6g04EVhuaBqvso9NrktvQR2GRUriuFuwZC6Y3Y661Qm9lHfoZa7IEWHzcSxAQTvK0O6InFi+LVzRsHGU72+ShJs495ltzNv+kxvAq6BEM7DvBW2xL2VTrhGiPvdIRnL8+waw=",
+    "selectedSingleSignOnService": {
+        "binding": "urn:oasis:names:tc:SAML:2.0:bindings:HTTP-Redirect",
+        "location": "https://samltest.id/idp/profile/SAML2/Redirect/SSO"
+      },
+    "supportedSingleSignOnServices": [
+      {
+        "binding": "urn:oasis:names:tc:SAML:2.0:bindings:HTTP-POST",
+        "location": "https://samltest.id/idp/profile/SAML2/POST/SSO"
+      },
+      {
+        "binding": "urn:oasis:names:tc:SAML:2.0:bindings:HTTP-Redirect",
+        "location": "https://samltest.id/idp/profile/SAML2/Redirect/SSO"
+      },
+      {
+        "binding": "urn:mace:shibboleth:1.0:profiles:AuthnRequest",
+        "location": "https://samltest.id/idp/profile/Shibboleth/SSO"
+      },
+      {
+        "binding": "urn:oasis:names:tc:SAML:2.0:bindings:HTTP-POST-SimpleSign",
+        "location": "https://samltest.id/idp/profile/SAML2/POST-SimpleSign/SSO"
+      }
+    ]
+}`
+
+4) To update new remote IDP by remoteIDPHost:
+
+  Put API Endpoint Url : `https://{gluu.host}/identity/restv1/api/v1/inbound-saml/trusted-idp/{remoteIDPHost}`
+
+  Header : Authorization token or UMA token
+
+  Body : 
+`  {
+    "name": "test",
+    "host": "test",
+    "signingCertificates": "MIIDBDCCAeygAwIBAgIhAOqA6qeE/ZnT2aXMzo57OYSY2iv/Qc83nIGyAK2Cw8ofMA0GCSqGSIb3DQEBDAUAMCExHzAdBgNVBAMMFm94QXV0aCBDQSBDZXJ0aWZpY2F0ZXMwHhcNMjIwMTE1MTIyMTUxWhcNMjIwMTE3MTIyMTU5WjAhMR8wHQYDVQQDDBZveEF1dGggQ0EgQ2VydGlmaWNhdGVzMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAjjPLe5gJcQc0tooQgGlajL/3xxvaVHbF/dpqelOQLKoKhC2apA5IKXBqG6elZVDPejAAmoGgnqurTF4YO8RslHSXr1NliikMOPayuzsA1kYObDhIu8W6jsSAaGErtuZPA0EnBK3/UcWkyuh04E25Lys4Du8Aj3i1DDMJXNlidSCT8Lp99nGpJM4syqScS4cDeLavwZ75oQfBLr1zA75e1pxvlo19x+lEox7fHcXD6HOGXiKGo240d+7GwbHjRdX092bSQCy0ahcvHhRIvW/6yNZjVLNUiKlYD757yVWg2qSO0bo6MIb6XJILEcw5bfpPPHX2kMW3/C7j0y9fxF6uRQIDAQABoycwJTAjBgNVHSUEHDAaBggrBgEFBQcDAQYIKwYBBQUHAwIGBFUdJQAwDQYJKoZIhvcNAQEMBQADggEBAIWRtCXzZrhPBANzp63ebRnboB1rZRDpUcOpwYKOv2P6/cRU6sspwpKbGMgPGeoulfvemXrvMP0MX0RmXuw+ZEH6Jsh6lY/VLnYUmxhM9mkGKHkeXnMOgU09tyWBLwCy2EibVMrmZUb4NuWZP2E89E+zoFW8R4S6i0xoB4SgUM+8s/0c7RTLXH4Eqwah0bwI1DKr/9ucWTTGTxM2CQL6g04EVhuaBqvso9NrktvQR2GRUriuFuwZC6Y3Y661Qm9lHfoZa7IEWHzcSxAQTvK0O6InFi+LVzRsHGU72+ShJs495ltzNv+kxvAq6BEM7DvBW2xL2VTrhGiPvdIRnL8+waw=",
+    "selectedSingleSignOnService": {
+        "binding": "urn:oasis:names:tc:SAML:2.0:bindings:HTTP-Redirect",
+        "location": "https://samltest.id/idp/profile/SAML2/Redirect/SSO"
+      },
+    "supportedSingleSignOnServices": [
+      {
+        "binding": "urn:oasis:names:tc:SAML:2.0:bindings:HTTP-POST",
+        "location": "https://samltest.id/idp/profile/SAML2/POST/SSO"
+      },
+      {
+        "binding": "urn:oasis:names:tc:SAML:2.0:bindings:HTTP-Redirect",
+        "location": "https://samltest.id/idp/profile/SAML2/Redirect/SSO"
+      },
+      {
+        "binding": "urn:mace:shibboleth:1.0:profiles:AuthnRequest",
+        "location": "https://samltest.id/idp/profile/Shibboleth/SSO"
+      },
+      {
+        "binding": "urn:oasis:names:tc:SAML:2.0:bindings:HTTP-POST-SimpleSign",
+        "location": "https://samltest.id/idp/profile/SAML2/POST-SimpleSign/SSO"
+      }
+    ]
+}`
+
+
+5) To Delete remote IDPs by remoteIDPHost
+
+  Delete API Endpoint Url : `https://{gluu.host}/identity/restv1/api/v1/inbound-saml/trusted-idp/{remoteIDPHost}`
+
+  Set Header parameters as per UMA or Test protection mode
 
 
 ## How to manage the data
