@@ -36,6 +36,41 @@ Here is the sample`trusted-idp` Entry's structure.
 ![image](https://user-images.githubusercontent.com/15937500/150825561-71716de0-b9f2-4c03-9279-308b54c60bea.png)
 
 
+Installation Instruction:
+`
+Add the REST API extension to an existing Gluu 4.3.x deployment by following these steps:
+
+1) Inside the Gluu chroot, navigate to /custom/libs/.
+2) In this folder, download the .jar file corresponding to the Gluu Server version currently installed:
+3) link jar file 
+4) Navigate to /opt/gluu/jetty/identity/webapps/.
+5) Create a file called identity.xml if it does not already exist.
+6) Add the following to identity.xml:
+
+
+<?xml version="1.0"  encoding="ISO-8859-1"?>
+<!DOCTYPE Configure PUBLIC "-//Jetty//Configure//EN" "http://www.eclipse.org/jetty/configure_9_0.dtd">
+
+<Configure class="org.eclipse.jetty.webapp.WebAppContext">
+  <Set name="contextPath">/identity</Set>
+  <Set name="war"><Property name="jetty.webapps" default="."/>/identity.war</Set>
+  <Set name="extractWAR">true</Set>
+
+  <Set name="extraClasspath">./custom/libs/[jarName].jar</Set>
+</Configure>
+7) On the second to last line, replace [jarName] with the name of the .jar file downloaded in step 2.
+
+8) Download latest identity.war 
+9) deploy this identity.war in location 
+10) update the latest schema in ldap   https://github.com/GluuFederation/community-edition-setup/blob/master/static/opendj/101-ox.ldif
+   location : /opendj/config/schema/
+
+
+
+`
+
+
+
 ## Endpoint Names
 
 To use Trust-IDP APIs, you have to first enable the oxTrust-api in gluu server, as per docs [oxtrust-api](https://gluu.org/docs/gluu-server/4.3/api-guide/oxtrust-api/)
