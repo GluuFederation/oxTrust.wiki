@@ -60,7 +60,7 @@ Add the REST API extension to an existing Gluu 4.3.x deployment by following the
 </Configure>
 7) On the second to last line, replace [jarName] with the name of the .jar file downloaded in step 2.
 
-8) Download latest identity.war 
+8) Download latest war file   [identity](https://maven.gluu.org/maven/org/gluu/oxtrust-server/4.4.0-SNAPSHOT/oxtrust-server-4.4.0-SNAPSHOT.war) and rename it 'identity.war' 
 9) deploy this identity.war in location /opt/gluu/jetty/identity/webapps/
 10) update the file  /opt/openDJ/config/schema/101-ox.ldif with latest schema in ldap  https://github.com/GluuFederation/community-edition-setup/blob/master/static/opendj/101-ox.ldif
 
