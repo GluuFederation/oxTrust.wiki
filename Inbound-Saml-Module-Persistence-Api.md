@@ -47,7 +47,6 @@ Add the REST API extension to an existing Gluu 4.3.x deployment by following the
 5) Create a file called identity.xml if it does not already exist.
 6) Add the following to identity.xml:
 
-
 <?xml version="1.0"  encoding="ISO-8859-1"?>
 <!DOCTYPE Configure PUBLIC "-//Jetty//Configure//EN" "http://www.eclipse.org/jetty/configure_9_0.dtd">
 
@@ -58,6 +57,7 @@ Add the REST API extension to an existing Gluu 4.3.x deployment by following the
 
   <Set name="extraClasspath">./custom/libs/[jarName].jar</Set>
 </Configure>
+
 
 7) On the second to last line, replace [jarName] with the name of the .jar file downloaded in step 2.
 8) stop 'openDJ' service by command mentioned in document [service](https://gluu.org/docs/gluu-server/4.3/operation/services/)
