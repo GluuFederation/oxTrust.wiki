@@ -71,8 +71,6 @@ Add the REST API extension to an existing Gluu 4.3.x deployment by following the
 
 `
 
-
-
 ## Endpoint Names
 
 To use Trust-IDP APIs, you have to first enable the oxTrust-api in gluu server, as per docs [oxtrust-api](https://gluu.org/docs/gluu-server/4.3/api-guide/oxtrust-api/)
