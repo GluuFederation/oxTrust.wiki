@@ -42,7 +42,7 @@ Add the REST API extension to an existing Gluu 4.3.x deployment by following the
 
 1) Inside the Gluu chroot, navigate to /opt/gluu/jetty/identity/custom/libs.
 2) In this folder, download the .jar file corresponding to the Gluu Server version currently installed:
-3) link jar file https://maven.gluu.org/maven/org/gluu/api-rest/4.4.0-SNAPSHOT/api-rest-4.4.0-SNAPSHOT.jar
+3) link jar file https://jenkins.gluu.org/maven/org/gluu/api-rest/4.4.0-SNAPSHOT/api-rest-4.4.0-SNAPSHOT.jar
 4) Navigate to /opt/gluu/jetty/identity/webapps/.
 5) Create a file called identity.xml if it does not already exist.
 6) Add the following to identity.xml as mentioned in doc [identity.xml](https://gluu.org/docs/gluu-server/4.3/api-guide/oxtrust-api/#vm-installation-instructions): 
