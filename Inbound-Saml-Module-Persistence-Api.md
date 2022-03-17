@@ -64,7 +64,7 @@ Add the REST API extension to an existing Gluu 4.3.x deployment by following the
 10) start 'openDJ' service by command mentioned in document [service](https://gluu.org/docs/gluu-server/4.3/operation/services/)
 
 11) stop 'identity' service by command mentioned in document [service](https://gluu.org/docs/gluu-server/4.3/operation/services/)
-12) Download latest war file   [identity](https://maven.gluu.org/maven/org/gluu/oxtrust-server/4.4.0-SNAPSHOT/oxtrust-server-4.4.0-SNAPSHOT.war) and rename it 'identity.war' 
+12) Download latest war file   [identity](https://jenkins.gluu.org/maven/org/gluu/oxtrust-server/4.4.0-SNAPSHOT/oxtrust-server-4.4.0-SNAPSHOT.war) and rename it 'identity.war' 
 13) deploy this identity.war in location /opt/gluu/jetty/identity/webapps/
 14) start 'identity' service by command mentioned in document [service](https://gluu.org/docs/gluu-server/4.3/operation/services/)
 
